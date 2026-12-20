@@ -421,6 +421,13 @@ h1, h2, h3, h4 {
   gap: 14px;
 }
 
+.hero-wa-note {
+  margin: 12px 0 0;
+  font-size: 0.94rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
 /* Portrait Stage (Architectural corner frame, no SaaS glow/dropshadow) */
 .hero-portrait-wrap {
   display: flex;
@@ -865,6 +872,27 @@ h1, h2, h3, h4 {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 12px;
+}
+
+.inperson-panel {
+  background-color: var(--parchment);
+  padding: 26px 24px;
+  border-left: 5px solid var(--navy);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.inperson-desc {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.02rem;
+}
+
+.btn-call-large {
+  width: 100%;
+  min-height: 54px;
+  font-size: 1.06rem;
 }
 
 .checklist-aside {

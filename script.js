@@ -7,7 +7,7 @@
   const TEXT = {
     bn: {
       demoLabel: 'ডেমো ওয়েবসাইট',
-      demoDashLink: 'সিরিয়াল তালিকা দেখুন →',
+      demoDashLink: 'অনলাইন তালিকা দেখুন →',
       brandName: 'ডাঃ মোঃ ফাহমিদুল হক (রিয়ন)',
       brandRole: 'ইউরোলজি বিশেষজ্ঞ ও সার্জন • কুমিল্লা ও ফেনী',
       navSchedule: 'সময়সূচি',
@@ -21,18 +21,19 @@
       heroSpec: 'ইউরোলজি বিশেষজ্ঞ ও এন্ডো-ল্যাপারোস্কোপিক সার্জন',
       heroDeg: 'এমবিবিএস, বিসিএস (স্বাস্থ্য), এম.এস (ইউরোলজি) — বাংলাদেশ মেডিকেল বিশ্ববিদ্যালয় (প্রাক্তন পিজি হাসপাতাল), ঢাকা',
       heroBmdc: 'বিএমডিসি রেজি: A-63275 • কনসালটেন্ট ইউরোলজিস্ট',
-      btnSerial: 'সিরিয়াল নিন',
-      btnWhatsapp: 'WhatsApp: ০১৯৫৭-১১০৮৮৫',
+      btnSerial: 'চেম্বার সিরিয়াল নিন',
+      btnWhatsapp: 'অনলাইন পরামর্শ (শুধু WhatsApp)',
+      heroWaNote: 'অনলাইন পরামর্শ: ০১৯৫৭-১১০৮৮৫ (শুধু WhatsApp বার্তা — কোনো কল করবেন না)',
       scheduleTitle: 'সাপ্তাহিক রোগী দেখার সময়সূচি ও চেম্বার',
-      scheduleSub: 'শনি থেকে শুক্রবার কুমিল্লায় (রবিবার বন্ধ) এবং প্রতি রবিবার ফেনীতে নিয়মিত রোগী দেখেন।',
+      scheduleSub: 'শনি–বৃহঃ ৩–৮টা ও শুক্রবার ৩–৫টা কুমিল্লায়; প্রতি রবিবার ৩:৩০–৭টা ফেনীতে নিয়মিত রোগী দেখেন।',
       cumillaTag: 'কুমিল্লা চেম্বার',
       cumillaHosp: 'মুন হসপিটাল লিমিটেড',
-      cumillaDays: 'শনিবার – শুক্রবার (রবিবার বন্ধ)',
-      cumillaHours: 'রোগী দেখার সময়: বিকাল ৩টা – রাত ৮টা',
+      cumillaDays: 'শনি – বৃহঃ: বিকাল ৩টা – রাত ৮টা',
+      cumillaHours: 'শুক্রবার: বিকাল ৩টা – বিকাল ৫টা (রবিবার বন্ধ)',
       cumillaAddr: 'শহীদ খাজা নিজাম উদ্দিন রোড, ঝাউতলা, কুমিল্লা।',
       cumillaCall: 'সিরিয়াল (কুমিল্লা): ০১৭১৭-৬৩৬০০৩',
       mapBtn: 'ম্যাপে দেখুন',
-      feniTag: 'ফেনী চেম্বার',
+      feniTag: 'ফেনী চেম্বার (সিরিয়াল নম্বর আলাদা)',
       feniHosp: 'ডিডি ল্যাব স্পেশালাইজড ডায়াগনস্টিক অ্যান্ড কনসালটেশন সেন্টার',
       feniDays: 'প্রতি রবিবার',
       feniHours: 'রোগী দেখার সময়: বিকাল ৩:৩০টা – রাত ৭টা',
@@ -45,41 +46,40 @@
         { num: '01', key: 'kidney', title: 'কিডনি ও মূত্রনালি (Kidney & Ureter)', desc: 'কিডনি বা মূত্রনালির পাথর, কোমর-পেটে ব্যথা, প্রস্রাবে রক্ত এবং এন্ডো-ল্যাপারোস্কোপিক সার্জারী।' },
         { num: '02', key: 'prostate', title: 'প্রোস্টেট ও মূত্রথলি (Prostate & Bladder)', desc: 'প্রোস্টেট বড় হওয়া, প্রস্রাবে জ্বালাপোড়া, আটকে যাওয়া বা ঘন ঘন প্রস্রাবের চিকিৎসা।' },
         { num: '03', key: 'andrology', title: 'অণ্ডকোষ, এন্ড্রোলজি ও পুরুষ বন্ধ্যাত্ব', desc: 'অণ্ডকোষের ব্যথা বা ফোলা, হরমোনজনিত সমস্যা, পুরুষ বন্ধ্যাত্ব ও যৌন স্বাস্থ্য পরামর্শ।' },
-        { num: '04', key: 'online', title: 'অনলাইন পরামর্শ (WhatsApp)', desc: 'দূরে থাকলে আগের রিপোর্ট WhatsApp-এ পাঠিয়ে পরামর্শ নেওয়ার সুযোগ (০১৯৫৭-১১০৮৮৫)।' }
+        { num: '04', key: 'online', title: 'অনলাইন পরামর্শ (শুধু WhatsApp)', desc: 'দূরে থাকলে ০১৯৫৭-১১০৮৮৫ নম্বরে শুধু WhatsApp মেসেজে রিপোর্ট পাঠিয়ে পরামর্শ নিন (কল নয়)।' }
       ],
-      careBook: 'সিরিয়াল নিন →',
-      bookingTitle: 'সিরিয়াল বা অনলাইন পরামর্শ নিন',
-      bookingSub: 'চেম্বার বেছে নিয়ে তথ্য পূরণ করুন—WhatsApp খুলে যাবে, অথবা সরাসরি সিরিয়াল নম্বরে কল করুন।',
+      careBook: 'পরামর্শ / সিরিয়াল →',
+      bookingTitle: 'চেম্বার সিরিয়াল ও অনলাইন পরামর্শ',
+      bookingSub: 'কুমিল্লা ও ফেনী চেম্বারে সরাসরি ফোনে সিরিয়াল নেওয়া হয়, আর অনলাইন পরামর্শের জন্য শুধু WhatsApp (কোনো কল নয়)।',
       modeCumilla: 'কুমিল্লা চেম্বার',
-      modeCumillaSub: 'শনি–শুক্র (রবি বাদে)',
+      modeCumillaSub: 'কল: ০১৭১৭-৬৩৬০০৩',
       modeFeni: 'ফেনী চেম্বার',
-      modeFeniSub: 'প্রতি রবিবার',
+      modeFeniSub: 'কল: ০১৮৯৮-২২১১১১',
       modeOnline: 'অনলাইন পরামর্শ',
-      modeOnlineSub: 'WhatsApp: ০১৯৫৭-১১০৮৮৫',
-      lblDate: 'দেখানোর তারিখ *',
+      modeOnlineSub: 'শুধু WhatsApp: ০১৯৫৭-১১০৮৮৫',
+      lblDate: 'পরামর্শের সম্ভাব্য তারিখ *',
       lblName: 'রোগীর নাম *',
-      lblPhone: 'মোবাইল নম্বর *',
+      lblPhone: 'আপনার WhatsApp / মোবাইল নম্বর *',
       lblAge: 'বয়স *',
-      lblProblem: 'মূল সমস্যা (সংক্ষেপে)',
-      btnSubmitWa: 'WhatsApp-এ সিরিয়াল পাঠান',
-      btnCallChamber: 'সরাসরি কল করুন',
-      asideTitle: 'আসার আগে সাথে রাখবেন',
+      lblProblem: 'মূল সমস্যা ও রিপোর্টের তথ্য',
+      btnSubmitWa: 'WhatsApp-এ বার্তা পাঠান (০১৯৫৭-১১০৮৮৫)',
+      asideTitle: 'যোগাযোগের নিয়ম ও প্রস্তুতি',
       asideItems: [
-        'পূর্ববর্তী প্রস্রাব পরীক্ষা, USG / KUB বা রক্তের ক্রিয়েটিনিন রিপোর্ট (থাকলে)',
-        'আগে খাওয়া ওষুধের নাম বা পুরনো প্রেসক্রিপশন',
-        'ডায়াবেটিস বা উচ্চ রক্তচাপ থাকলে তার রিপোর্ট'
+        'কুমিল্লা চেম্বারের সিরিয়াল: ০১৭১৭-৬৩৬০০৩ (মুন হসপিটাল)',
+        'ফেনী চেম্বারের সিরিয়াল আলাদা: ০১৮৯৮-২২১১১১ (ডিডি ল্যাব)',
+        'আসার সময় পূর্ববর্তী USG / KUB, প্রস্রাব ও রক্তের ক্রিয়েটিনিন রিপোর্ট সাথে রাখবেন'
       ],
-      asideOnlineTitle: 'অনলাইন পরামর্শের নম্বর',
-      asideOnlineDesc: '০১৯৫৭-১১০৮৮৫ (WhatsApp) — রিপোর্টের স্পষ্ট ছবি পাঠিয়ে সিরিয়াল কনফার্ম করুন।',
-      stickyCall: 'কল করুন',
-      stickyWa: 'WhatsApp সিরিয়াল',
+      asideOnlineTitle: 'অনলাইন পরামর্শ — শুধু WhatsApp',
+      asideOnlineDesc: '০১৯৫৭-১১০৮৮৫ নম্বরে কল করবেন না; শুধু WhatsApp মেসেজে রিপোর্টের ছবি ও সমস্যা পাঠাবেন।',
+      stickyCall: 'চেম্বার কল',
+      stickyWa: 'অনলাইন (WhatsApp)',
       footerRole: 'এমবিবিএস, বিসিএস (স্বাস্থ্য), এম.এস (ইউরোলজি) • বিএমডিসি রেজি: A-63275',
       footerNotice: 'এই ওয়েবসাইটের তথ্য রোগীর সচেতনতার জন্য, জরুরি অবস্থায় নিকটস্থ হাসপাতালে যোগাযোগ করুন।',
       footerCredit: 'ওয়েবসাইট: Zayvik'
     },
     en: {
-      demoLabel: 'Demo Website — Dr. Md. Fahmidul Haque (Riyon)',
-      demoDashLink: 'Open Demo Dashboard →',
+      demoLabel: 'Demo Website',
+      demoDashLink: 'Online Requests →',
       brandName: 'Dr. Md. Fahmidul Haque',
       brandRole: 'Urology Specialist • Cumilla & Feni',
       navSchedule: 'Schedule',
@@ -93,18 +93,19 @@
       heroSpec: 'Urology Specialist & Endo-Laparoscopic Surgeon',
       heroDeg: 'MBBS, BCS (Health), MS (Urology) — Bangladesh Medical University (Ex. PG Hospital), Dhaka',
       heroBmdc: 'BMDC Reg. No: A-63275 • Consultant Urologist',
-      btnSerial: 'Book Appointment',
-      btnWhatsapp: 'WhatsApp: 01957-110885',
+      btnSerial: 'Chamber Serials',
+      btnWhatsapp: 'Online Consultation (WhatsApp Only)',
+      heroWaNote: 'Online Consultation: 01957-110885 (WhatsApp Messages Only — No Voice Calls)',
       scheduleTitle: 'Weekly Chamber Schedule',
-      scheduleSub: 'Available in Cumilla Saturday–Friday (closed Sunday) and in Feni every Sunday.',
+      scheduleSub: 'Cumilla Sat–Thu (3–8 PM) & Friday (3–5 PM); Feni every Sunday (3:30–7 PM).',
       cumillaTag: 'Cumilla Chamber',
       cumillaHosp: 'Moon Hospital Limited',
-      cumillaDays: 'Saturday – Friday (Closed Sunday)',
-      cumillaHours: 'Visiting Hours: 3:00 PM – 8:00 PM (From 2:30 PM)',
+      cumillaDays: 'Sat – Thu: 3:00 PM – 8:00 PM',
+      cumillaHours: 'Friday: 3:00 PM – 5:00 PM (Closed Sunday)',
       cumillaAddr: 'Shahid Khawaja Nizamuddin Road, Jhautola, Cumilla.',
       cumillaCall: 'Cumilla Serial: 01717-636003',
       mapBtn: 'View Map',
-      feniTag: 'Feni Chamber',
+      feniTag: 'Feni Chamber (Separate Serial)',
       feniHosp: 'DD Lab Specialised Diagnostic & Consultation Centre',
       feniDays: 'Every Sunday',
       feniHours: 'Visiting Hours: 3:30 PM – 7:00 PM',
@@ -117,34 +118,33 @@
         { num: '01', key: 'kidney', title: 'Kidneys, Ureter & Stone Disease', desc: 'Kidney and ureteric stones, flank pain, urinary blood, and endo-laparoscopic surgery.' },
         { num: '02', key: 'prostate', title: 'Prostate & Bladder Care', desc: 'Prostate enlargement, slow urinary stream, urinary retention, burning, and bladder infection.' },
         { num: '03', key: 'andrology', title: 'Testis, Andrology & Male Infertility', desc: 'Testicular pain or swelling, hormonal evaluation, male infertility, and confidential care.' },
-        { num: '04', key: 'online', title: 'Online Consultation (WhatsApp)', desc: 'Share test reports via WhatsApp at 01957-110885 for guided follow-up and initial review.' }
+        { num: '04', key: 'online', title: 'Online Consultation (WhatsApp Only)', desc: 'Send test reports via WhatsApp message at 01957-110885 (no phone calls on this number).' }
       ],
-      careBook: 'Book →',
-      bookingTitle: 'Book Serial or Online Consultation',
-      bookingSub: 'Select your preferred location—WhatsApp opens with your filled appointment request, or call the chamber directly.',
+      careBook: 'Select →',
+      bookingTitle: 'Chamber Serial & Online Consultation',
+      bookingSub: 'Call the designated chamber numbers for in-person serials; use WhatsApp only for online consultations.',
       modeCumilla: 'Cumilla Chamber',
-      modeCumillaSub: 'Sat–Fri (Excl. Sun)',
+      modeCumillaSub: 'Call: 01717-636003',
       modeFeni: 'Feni Chamber',
-      modeFeniSub: 'Every Sunday',
+      modeFeniSub: 'Call: 01898-221111',
       modeOnline: 'Online Consultation',
-      modeOnlineSub: 'WhatsApp: 01957-110885',
+      modeOnlineSub: 'WhatsApp Only: 01957-110885',
       lblDate: 'Preferred Date *',
       lblName: 'Patient Name *',
-      lblPhone: 'Mobile Number *',
+      lblPhone: 'Your WhatsApp / Mobile Number *',
       lblAge: 'Age *',
-      lblProblem: 'Brief Symptoms (Optional)',
-      btnSubmitWa: 'Send via WhatsApp',
-      btnCallChamber: 'Call Chamber',
-      asideTitle: 'What to Keep Ready',
+      lblProblem: 'Symptoms & Report Summary',
+      btnSubmitWa: 'Send WhatsApp Message (01957-110885)',
+      asideTitle: 'Booking Rules & Preparation',
       asideItems: [
-        'Previous USG / KUB, Urine R/E or C/S, and Serum Creatinine reports (if done)',
-        'List of current medications or previous prescriptions',
-        'Recent diabetes or blood pressure records if applicable'
+        'Cumilla Serial Desk: 01717-636003 (Moon Hospital Limited)',
+        'Feni Serial Desk (Separate): 01898-221111 (DD Lab, Sunday Only)',
+        'Bring previous USG / KUB, Urine R/E, and Serum Creatinine reports if done'
       ],
-      asideOnlineTitle: 'Online Consultation',
-      asideOnlineDesc: '01957-110885 (WhatsApp) — Send clear photos of your reports when scheduling.',
-      stickyCall: 'Call Now',
-      stickyWa: 'WhatsApp',
+      asideOnlineTitle: 'Online Consultation — WhatsApp Only',
+      asideOnlineDesc: 'Please do NOT call 01957-110885; send WhatsApp text/reports only.',
+      stickyCall: 'Call Chamber',
+      stickyWa: 'Online (WhatsApp)',
       footerRole: 'MBBS, BCS (Health), MS (Urology) • BMDC Reg: A-63275',
       footerNotice: 'Information on this website supports patient awareness; in emergencies visit the nearest hospital.',
       footerCredit: 'Website: Zayvik'
@@ -185,26 +185,17 @@
     return { todayYmd, weekday, hour };
   }
 
-  function addDaysYmd(ymd, n) {
-    const [y, m, d] = ymd.split('-').map(Number);
-    return new Date(Date.UTC(y, m - 1, d + n)).toISOString().slice(0, 10);
-  }
-
-  function weekdayOfYmd(ymd) {
-    const [y, m, d] = ymd.split('-').map(Number);
-    return new Date(Date.UTC(y, m - 1, d)).getUTCDay();
-  }
-
   function computeLiveStatus(now) {
     const isEn = currentLang === 'en';
     const { weekday, hour } = now;
+
     if (weekday === 0) {
-      // Sunday: Feni 3:30 PM - 7:00 PM
+      // Sunday: Feni 3:30 PM – 7:00 PM
       if (hour >= 15 && hour < 19) {
         return {
           open: true,
           text: isEn
-            ? 'Open Today in Feni (DD Lab) • Until 7:00 PM'
+            ? 'Today in Feni (DD Lab) • Open until 7:00 PM'
             : 'আজ ফেনীতে রোগী দেখছেন (ডিডি ল্যাব) • রাত ৭টা পর্যন্ত'
         };
       }
@@ -212,32 +203,58 @@
         return {
           open: false,
           text: isEn
-            ? 'Sunday in Feni (DD Lab) • Opens today at 3:30 PM'
-            : 'আজ রবিবার ফেনী চেম্বার • বিকেল ৩:৩০টায় বসবেন'
+            ? 'Sunday in Feni (DD Lab) • Opens today 3:30 PM – 7:00 PM'
+            : 'আজ রবিবার ফেনী চেম্বার • বিকেল ৩:৩০টা – রাত ৭টা বসবেন'
         };
       }
       return {
         open: false,
         text: isEn
           ? 'Closed Now • Next session Monday 3:00 PM in Cumilla'
-          : 'এখন বন্ধ • আগামীকাল সোমবার বিকাল ৩টায় কুমিল্লায় বসবেন'
+          : 'এখন বন্ধ • আগামীকাল সোমবার বিকাল ৩টায় কুমিল্লায় বসবেন'
       };
     }
 
-    // Sat–Fri (excluding Sunday): Cumilla 3 PM - 8 PM
+    if (weekday === 5) {
+      // Friday: Cumilla 3:00 PM – 5:00 PM ONLY
+      if (hour >= 15 && hour < 17) {
+        return {
+          open: true,
+          text: isEn
+            ? 'Open Today (Friday) in Cumilla • Until 5:00 PM'
+            : 'এখন কুমিল্লায় রোগী দেখছেন (মুন হসপিটাল) • আজ শুক্রবার বিকাল ৫টা পর্যন্ত'
+        };
+      }
+      if (hour < 15) {
+        return {
+          open: false,
+          text: isEn
+            ? 'Friday in Cumilla (Moon Hospital) • Today 3:00 PM – 5:00 PM'
+            : 'আজ শুক্রবার কুমিল্লা চেম্বার • বিকাল ৩টা – বিকাল ৫টা পর্যন্ত বসবেন'
+        };
+      }
+      return {
+        open: false,
+        text: isEn
+          ? 'Closed Now • Next session Saturday 3:00 PM in Cumilla'
+          : 'এখন বন্ধ • আগামীকাল শনিবার বিকাল ৩টায় কুমিল্লায় বসবেন'
+      };
+    }
+
+    // Sat, Mon, Tue, Wed, Thu: Cumilla 3:00 PM – 8:00 PM
     if (hour >= 15 && hour < 20) {
       return {
         open: true,
         text: isEn
           ? 'Open Today in Cumilla (Moon Hospital) • Until 8:00 PM'
-          : 'এখন কুমিল্লায় রোগী দেখছেন (মুন হসপিটাল) • রাত ৮টা পর্যন্ত'
+          : 'এখন কুমিল্লায় রোগী দেখছেন (মুন হসপিটাল) • রাত ৮টা পর্যন্ত'
       };
     }
     if (hour < 15) {
       return {
         open: false,
         text: isEn
-          ? 'Cumilla Chamber (Moon Hospital) • Today from 3:00 PM – 8:00 PM'
+          ? 'Today in Cumilla (Moon Hospital) • Opens 3:00 PM – 8:00 PM'
           : 'আজ কুমিল্লা চেম্বার • বিকাল ৩টা – রাত ৮টা পর্যন্ত বসবেন'
       };
     }
@@ -246,14 +263,22 @@
         open: false,
         text: isEn
           ? 'Closed Now • Tomorrow Sunday 3:30 PM in Feni'
-          : 'এখন বন্ধ • আগামীকাল রবিবার বিকাল ৩:৩০টায় ফেনীতে বসবেন'
+          : 'এখন বন্ধ • আগামীকাল রবিবার বিকাল ৩:৩০টায় ফেনীতে বসবেন'
+      };
+    }
+    if (weekday === 4) {
+      return {
+        open: false,
+        text: isEn
+          ? 'Closed Now • Tomorrow Friday 3:00 PM – 5:00 PM in Cumilla'
+          : 'এখন বন্ধ • আগামীকাল শুক্রবার বিকাল ৩টা – ৫টা কুমিল্লায় বসবেন'
       };
     }
     return {
       open: false,
       text: isEn
-        ? 'Closed Now • Next session tomorrow 3:00 PM in Cumilla'
-        : 'এখন বন্ধ • আগামীকাল বিকাল ৩টায় কুমিল্লায় বসবেন'
+        ? 'Closed Now • Tomorrow 3:00 PM – 8:00 PM in Cumilla'
+        : 'এখন বন্ধ • আগামীকাল বিকাল ৩টায় কুমিল্লায় বসবেন'
     };
   }
 
@@ -261,23 +286,27 @@
     const el = document.getElementById('week-strip');
     if (!el) return;
     const isEn = currentLang === 'en';
-    const order = [6, 0, 1, 2, 3, 4, 5]; // Sat..Fri
-    const names = isEn
-      ? ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
-      : ['রবিবার', 'শনি', 'সোমবার', 'মঙ্গলবার', 'বুধবার', 'বৃহঃ', 'শুক্রবার'];
-    names[0] = isEn ? 'Sunday' : 'রবিবার';
-    names[1] = isEn ? 'Monday' : 'সোমবার';
-    names[2] = isEn ? 'Tuesday' : 'মঙ্গলবার';
-    names[3] = isEn ? 'Wednesday' : 'বুধবার';
-    names[4] = isEn ? 'Thursday' : 'বৃহঃ';
-    names[5] = isEn ? 'Friday' : 'শুক্রবার';
-    names[6] = isEn ? 'Saturday' : 'শনিবার';
+    const order = [6, 0, 1, 2, 3, 4, 5];
+    const names = {
+      0: isEn ? 'Sunday' : 'রবিবার',
+      1: isEn ? 'Monday' : 'সোমবার',
+      2: isEn ? 'Tuesday' : 'মঙ্গলবার',
+      3: isEn ? 'Wednesday' : 'বুধবার',
+      4: isEn ? 'Thursday' : 'বৃহঃ',
+      5: isEn ? 'Friday' : 'শুক্রবার',
+      6: isEn ? 'Saturday' : 'শনিবার'
+    };
 
     el.innerHTML = order.map((wd) => {
       const isFeni = wd === 0;
+      const isFri = wd === 5;
       const isToday = wd === now.weekday;
       const place = isFeni ? (isEn ? 'Feni' : 'ফেনী') : (isEn ? 'Cumilla' : 'কুমিল্লা');
-      const time = isFeni ? (isEn ? '3:30 – 7 PM' : '৩:৩০ – ৭টা') : (isEn ? '3:00 – 8 PM' : '৩টা – ৮টা');
+      const time = isFeni
+        ? (isEn ? '3:30 – 7 PM' : '৩:৩০ – ৭টা')
+        : isFri
+          ? (isEn ? '3:00 – 5 PM' : '৩টা – ৫টা')
+          : (isEn ? '3:00 – 8 PM' : '৩টা – ৮টা');
       const todayBadge = isToday ? `<span class="week-today-tag">${isEn ? 'Today' : 'আজ'}</span>` : '';
       return `<div class="week-cell ${isFeni ? 'is-feni' : ''} ${isToday ? 'is-today' : ''}">
         <span class="week-day">${names[wd]}</span>
@@ -306,12 +335,10 @@
     el.querySelectorAll('[data-preselect-care]').forEach((a) => {
       a.addEventListener('click', () => {
         const key = a.getAttribute('data-preselect-care');
-        const prob = document.getElementById('f-problem');
         if (key === 'online') {
           selectBookingMode('online');
-        } else if (prob) {
-          const hit = t.careItems.find((x) => x.key === key);
-          if (hit) prob.value = hit.title;
+        } else {
+          selectBookingMode('cumilla');
         }
       });
     });
@@ -327,76 +354,71 @@
       btn.setAttribute('aria-pressed', active ? 'true' : 'false');
     });
 
-    const dateInput = document.getElementById('f-date');
+    const inpersonPanel = document.getElementById('inperson-serial-panel');
+    const onlineForm = document.getElementById('serial-form');
+    const hoursEl = document.getElementById('inperson-hours-text');
+    const descEl = document.getElementById('inperson-desc');
     const callBtn = document.getElementById('btn-call-chamber');
+    const isEn = currentLang === 'en';
     const now = getDhakaNow();
 
-    if (dateInput) {
-      dateInput.min = now.todayYmd;
-      if (mode === 'feni') {
-        for (let i = 0; i <= 7; i++) {
-          const cand = addDaysYmd(now.todayYmd, i);
-          if (weekdayOfYmd(cand) === 0) {
-            dateInput.value = cand;
-            break;
-          }
+    if (mode === 'online') {
+      if (inpersonPanel) inpersonPanel.hidden = true;
+      if (onlineForm) onlineForm.hidden = false;
+
+      const dateInput = document.getElementById('f-date');
+      if (dateInput) {
+        dateInput.min = now.todayYmd;
+        if (!dateInput.value || dateInput.value < now.todayYmd) {
+          dateInput.value = now.todayYmd;
         }
-      } else if (mode === 'cumilla') {
-        if (!dateInput.value || dateInput.value < now.todayYmd || weekdayOfYmd(dateInput.value) === 0) {
-          for (let i = 0; i <= 7; i++) {
-            const cand = addDaysYmd(now.todayYmd, i);
-            if (weekdayOfYmd(cand) !== 0) {
-              dateInput.value = cand;
-              break;
-            }
-          }
-        }
-      } else if (!dateInput.value || dateInput.value < now.todayYmd) {
-        dateInput.value = now.todayYmd;
       }
-      updateScheduleHint();
-    }
-
-    if (callBtn) {
-      if (mode === 'feni') {
-        callBtn.href = 'tel:' + (cfg.feniPhone || '01898221111');
-        callBtn.textContent = currentLang === 'en' ? 'Call Feni: 01898-221111' : 'কল করুন (ফেনী): ০১৮৯৮-২২১১১১';
-      } else if (mode === 'cumilla') {
-        callBtn.href = 'tel:' + (cfg.cumillaPhone || '01717636003');
-        callBtn.textContent = currentLang === 'en' ? 'Call Cumilla: 01717-636003' : 'কল করুন (কুমিল্লা): ০১৭১৭-৬৩৬০০৩';
-      } else {
-        callBtn.href = 'https://wa.me/' + (cfg.whatsappIntl || '8801957110885');
-        callBtn.textContent = currentLang === 'en' ? 'WhatsApp: 01957-110885' : 'WhatsApp: ০১৯৫৭-১১০৮৮৫';
+      const hint = document.getElementById('schedule-hint');
+      if (hint) {
+        hint.textContent = isEn
+          ? 'Online Consultation: WhatsApp message ONLY at 01957-110885 (Do not call this number).'
+          : 'অনলাইন পরামর্শ: ০১৯৫৭-১১০৮৮৫ নম্বরে শুধু WhatsApp মেসেজ পাঠান (কোনো কল করবেন না)।';
       }
-    }
-  }
-
-  function updateScheduleHint() {
-    const hint = document.getElementById('schedule-hint');
-    const dateInput = document.getElementById('f-date');
-    if (!hint || !dateInput) return;
-    const isEn = currentLang === 'en';
-    const d = dateInput.value;
-    if (!d) return;
-    const wd = weekdayOfYmd(d);
-
-    if (selectedMode === 'online') {
-      hint.textContent = isEn
-        ? 'Online Consultation: Reports are reviewed via WhatsApp (01957-110885).'
-        : 'অনলাইন পরামর্শ: WhatsApp-এ (০১৯৫৭-১১০৮৮৫) রিপোর্ট পাঠিয়ে সময় নির্ধারণ করুন।';
       return;
     }
 
-    if (wd === 0) {
-      if (selectedMode === 'cumilla') selectBookingMode('feni');
-      hint.textContent = isEn
-        ? 'Sunday selected — Feni Chamber (DD Lab, 3:30 PM – 7:00 PM) is active.'
-        : 'রবিবার — ফেনী চেম্বার (ডিডি ল্যাব, বিকাল ৩:৩০টা – রাত ৭টা) নির্ধারিত হয়েছে।';
+    if (inpersonPanel) inpersonPanel.hidden = false;
+    if (onlineForm) onlineForm.hidden = true;
+
+    if (mode === 'feni') {
+      if (hoursEl) {
+        hoursEl.textContent = isEn
+          ? 'Feni Chamber (DD Lab) • Every Sunday, 3:30 PM – 7:00 PM'
+          : 'ফেনী চেম্বার (ডিডি ল্যাব) • প্রতি রবিবার বিকাল ৩:৩০টা – রাত ৭টা';
+      }
+      if (descEl) {
+        descEl.textContent = isEn
+          ? 'Feni serial desk is handled separately at 01898-221111 (336 Maa Plaza, SSK Road, Feni).'
+          : 'ফেনী চেম্বারের সিরিয়াল আলাদাভাবে সরাসরি ফোনে নেওয়া হয় (৩৩৬ মা প্লাজা, এসএসকে রোড, ফেনী)।';
+      }
+      if (callBtn) {
+        callBtn.href = 'tel:' + (cfg.feniPhone || '01898221111');
+        callBtn.textContent = isEn
+          ? 'Call for Feni Serial: 01898-221111'
+          : 'ফেনী সিরিয়ালের জন্য কল করুন: ০১৮৯৮-২২১১১১';
+      }
     } else {
-      if (selectedMode === 'feni') selectBookingMode('cumilla');
-      hint.textContent = isEn
-        ? 'Cumilla Chamber (Moon Hospital, 3:00 PM – 8:00 PM) is selected.'
-        : 'কুমিল্লা চেম্বার (মুন হসপিটাল, বিকাল ৩টা – রাত ৮টা) নির্ধারিত হয়েছে।';
+      if (hoursEl) {
+        hoursEl.textContent = isEn
+          ? 'Cumilla (Moon Hospital) • Sat–Thu 3–8 PM | Friday 3–5 PM (Closed Sunday)'
+          : 'কুমিল্লা চেম্বার (মুন হসপিটাল) • শনি–বৃহঃ ৩টা–৮টা | শুক্রবার ৩টা–৫টা (রবিবার বন্ধ)';
+      }
+      if (descEl) {
+        descEl.textContent = isEn
+          ? 'Please call the Cumilla serial desk directly on 01717-636003 (Shahid Khawaja Nizamuddin Road, Jhautola).'
+          : 'কুমিল্লা চেম্বারে দেখানোর জন্য সরাসরি ০১৭১৭-৬৩৬০০৩ নম্বরে কল করে সিরিয়াল নিন (ঝাউতলা, কুমিল্লা)।';
+      }
+      if (callBtn) {
+        callBtn.href = 'tel:' + (cfg.cumillaPhone || '01717636003');
+        callBtn.textContent = isEn
+          ? 'Call for Cumilla Serial: 01717-636003'
+          : 'কুমিল্লা সিরিয়ালের জন্য কল করুন: ০১৭১৭-৬৩৬০০৩';
+      }
     }
   }
 
@@ -425,7 +447,7 @@
       liveBox.classList.toggle('is-closed', !st.open);
     }
 
-    const stickyCall = document.querySelector('.sticky-call');
+    const stickyCall = document.getElementById('sticky-call-btn');
     if (stickyCall) {
       stickyCall.href = now.weekday === 0
         ? 'tel:' + (cfg.feniPhone || '01898221111')
@@ -470,11 +492,6 @@
       btn.addEventListener('click', () => selectBookingMode(btn.getAttribute('data-mode')));
     });
 
-    const dateInput = document.getElementById('f-date');
-    if (dateInput) {
-      dateInput.addEventListener('change', updateScheduleHint);
-    }
-
     const form = document.getElementById('serial-form');
     if (form) {
       form.addEventListener('submit', (e) => {
@@ -507,12 +524,7 @@
           return;
         }
 
-        const placeLabel = selectedMode === 'feni'
-          ? (isEn ? 'Feni (DD Lab - Sunday 3:30-7 PM)' : 'ফেনী চেম্বার (ডিডি ল্যাব - রবিবার বিকাল ৩:৩০–৭টা)')
-          : selectedMode === 'online'
-            ? (isEn ? 'Online Consultation' : 'অনলাইন পরামর্শ')
-            : (isEn ? 'Cumilla (Moon Hospital - 3-8 PM)' : 'কুমিল্লা চেম্বার (মুন হসপিটাল - বিকাল ৩–৮টা)');
-
+        const placeLabel = isEn ? 'Online Consultation (WhatsApp Only)' : 'অনলাইন পরামর্শ (শুধু WhatsApp)';
         const store = JSON.parse(localStorage.getItem('rfh_demo_bookings_v1') || '[]');
         store.unshift({
           id: Date.now(),
@@ -527,16 +539,16 @@
         localStorage.setItem('rfh_demo_bookings_v1', JSON.stringify(store));
 
         const waMsg = isEn
-          ? `Assalamu Alaikum, I would like an appointment with Dr. Md. Fahmidul Haque.\nLocation: ${placeLabel}\nDate: ${d}\nName: ${name}\nPhone: ${phone}\nAge: ${age}${problem ? '\nProblem: ' + problem : ''}`
-          : `আসসালামু আলাইকুম, আমি ডাঃ মোঃ ফাহমিদুল হক (রিয়ন)-এর সিরিয়াল নিতে চাই।\nচেম্বার/ধরন: ${placeLabel}\nতারিখ: ${d}\nরোগীর নাম: ${name}\nমোবাইল: ${phone}\nবয়স: ${age}${problem ? '\nসমস্যা: ' + problem : ''}`;
+          ? `Assalamu Alaikum, I would like an Online Consultation with Dr. Md. Fahmidul Haque.\nPreferred Date: ${d}\nPatient Name: ${name}\nWhatsApp/Phone: ${phone}\nAge: ${age}${problem ? '\nProblem: ' + problem : ''}`
+          : `আসসালামু আলাইকুম, আমি ডাঃ মোঃ ফাহমিদুল হক (রিয়ন)-এর অনলাইন পরামর্শ নিতে চাই।\nসম্ভাব্য তারিখ: ${d}\nরোগীর নাম: ${name}\nমোবাইল: ${phone}\nবয়স: ${age}${problem ? '\nসমস্যা: ' + problem : ''}`;
 
         const waUrl = `https://wa.me/${cfg.whatsappIntl || '8801957110885'}?text=${encodeURIComponent(waMsg)}`;
         window.open(waUrl, '_blank', 'noopener,noreferrer');
 
         if (info) {
           info.textContent = isEn
-            ? 'WhatsApp opened with your serial details.'
-            : 'আপনার সিরিয়ালের তথ্যসহ WhatsApp খোলা হয়েছে।';
+            ? 'WhatsApp opened for 01957-110885.'
+            : '০১৯৫৭-১১০৮৮৫ নম্বরে বার্তা পাঠাতে WhatsApp খোলা হয়েছে।';
           info.hidden = false;
         }
       });
