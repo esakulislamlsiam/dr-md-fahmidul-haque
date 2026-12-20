@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>চেম্বারের সিরিয়াল তালিকা — ডাঃ মোঃ ফাহমিদুল হক</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@700&family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body style="background: var(--parchment);">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-lockup">
+        <span class="brand-monogram">FH</span>
+        <span class="brand-copy">
+          <span class="brand-name">চেম্বারের সিরিয়াল তালিকা</span>
+          <span class="brand-role">ডাঃ মোঃ ফাহমিদুল হক (রিয়ন)</span>
+        </span>
+      </a>
+      <a href="index.html" class="btn btn-outline">← মূল পাতায় ফিরুন</a>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:20px;">
+        <h1>সংরক্ষিত সিরিয়াল</h1>
+        <button id="clear-btn" type="button" class="btn btn-outline">তালিকা মুছুন</button>
+      </div>
+      <div id="list-box" style="display:grid;gap:12px;"></div>
+    </div>
+  </main>
+
+  <script>
+    const KEY = 'rfh_demo_bookings_v1';
+    const box = document.getElementById('list-box');
+    function esc(s) {
+      return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+    function render() {
+      const items = JSON.parse(localStorage.getItem(KEY) || '[]');
+      if (!items.length) {
+        box.innerHTML = '<p style="background:#fff;padding:24px;border-left:4px solid var(--teal);">এখনো কোনো সিরিয়াল জমা হয়নি।</p>';
+        return;
+      }
+      box.innerHTML = items.map((x) => `
+        <div style="background:#fff;padding:20px;border-left:5px solid var(--navy);">
+          <strong style="color:var(--teal);">${esc(x.chamber)} • ${esc(x.date)}</strong>
+          <h3 style="margin:6px 0 4px;">${esc(x.name)} (${esc(x.age)})</h3>
+          <p style="margin:0;">মোবাইল: ${esc(x.phone)}${x.problem ? ' • সমস্যা: ' + esc(x.problem) : ''}</p>
+        </div>`).join('');
+    }
+    document.getElementById('clear-btn').addEventListener('click', () => {
+      localStorage.removeItem(KEY);
+      render();
+    });
+    render();
+  </script>
+</body>
+</html>
