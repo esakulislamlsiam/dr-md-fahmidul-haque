@@ -18,7 +18,7 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
 
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230C2338'/%3E%3Crect x='0' y='56' width='64' height='8' fill='%230D6E6E'/%3E%3Ctext x='32' y='41' font-family='sans-serif' font-size='26' font-weight='700' text-anchor='middle' fill='%23FFFFFF'%3EFH%3C/text%3E%3C/svg%3E">
+  <link rel="icon" type="image/png" href="assets/logo-emblem.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -66,7 +66,9 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand-lockup">
-        <span class="brand-monogram" aria-hidden="true">FH</span>
+        <span class="brand-logo-emblem">
+          <img src="assets/logo-emblem.png" alt="ডাঃ মোঃ ফাহমিদুল হক লোগো" width="54" height="54" decoding="async">
+        </span>
         <span class="brand-copy">
           <span class="brand-name" data-i18n="brandName">ডাঃ মোঃ ফাহমিদুল হক (রিয়ন)</span>
           <span class="brand-role" data-i18n="brandRole">ইউরোলজি বিশেষজ্ঞ ও সার্জন • কুমিল্লা ও ফেনী</span>
@@ -106,42 +108,58 @@
     <!-- ১. হিরো -->
     <section id="top" class="hero">
       <div class="container hero-grid">
-        <div>
-          <p class="hero-workplace" data-i18n="workplace">কুমিল্লা মেডিকেল কলেজ এন্ড হাসপাতাল</p>
-          <h1 data-i18n="heroName">ডাঃ মোঃ ফাহমিদুল হক (রিয়ন)</h1>
-          <p class="hero-specialty" data-i18n="heroSpec">ইউরোলজি বিশেষজ্ঞ ও এন্ডো-ল্যাপারোস্কোপিক সার্জন</p>
-          <p class="hero-degrees" data-i18n="heroDeg">এমবিবিএস, বিসিএস (স্বাস্থ্য), এম.এস (ইউরোলজি) — বাংলাদেশ মেডিকেল বিশ্ববিদ্যালয় (প্রাক্তন পিজি হাসপাতাল), ঢাকা</p>
-          <p class="hero-bmdc" data-i18n="heroBmdc">বিএমডিসি রেজি: A-63275 • কনসালটেন্ট ইউরোলজিস্ট</p>
+        <div class="hero-copy-col">
+          <p class="hero-workplace hero-anim anim-d1" data-i18n="workplace">কুমিল্লা মেডিকেল কলেজ এন্ড হাসপাতাল</p>
+          <h1 class="hero-anim anim-d2" data-i18n="heroName">ডাঃ মোঃ ফাহমিদুল হক (রিয়ন)</h1>
+          <p class="hero-specialty hero-anim anim-d2" data-i18n="heroSpec">ইউরোলজি বিশেষজ্ঞ ও এন্ডো-ল্যাপারোস্কোপিক সার্জন</p>
+          <p class="hero-degrees hero-anim anim-d3" data-i18n="heroDeg">এমবিবিএস, বিসিএস (স্বাস্থ্য), এম.এস (ইউরোলজি) — বাংলাদেশ মেডিকেল বিশ্ববিদ্যালয় (প্রাক্তন পিজি হাসপাতাল), ঢাকা</p>
+          <p class="hero-bmdc hero-anim anim-d3" data-i18n="heroBmdc">বিএমডিসি রেজি: A-63275 • কনসালটেন্ট ইউরোলজিস্ট</p>
 
-          <div id="hero-live-status" class="hero-live-line" role="status" aria-live="polite">
+          <div id="hero-live-status" class="hero-live-line hero-anim anim-d4" role="status" aria-live="polite">
             <span class="live-dot" aria-hidden="true"></span>
             <span id="hero-live-text">কুমিল্লা ও ফেনী চেম্বার</span>
           </div>
 
-          <div class="hero-cta-row">
+          <div class="hero-cta-row hero-anim anim-d4">
             <a href="#booking" class="btn btn-navy" data-i18n="btnSerial">চেম্বার সিরিয়াল নিন</a>
             <a href="https://wa.me/8801957110885" target="_blank" rel="noopener noreferrer" class="btn btn-teal" data-i18n="btnWhatsapp">অনলাইন পরামর্শ (শুধু WhatsApp)</a>
           </div>
-          <p class="hero-wa-note" data-i18n="heroWaNote">অনলাইন পরামর্শ: ০১৯৫৭-১১০৮৮৫ (শুধু WhatsApp বার্তা — কল গ্রহণযোগ্য নয়)</p>
+          <p class="hero-wa-note hero-anim anim-d4" data-i18n="heroWaNote">অনলাইন পরামর্শ: ০১৯৫৭-১১০৮৮৫ (শুধু WhatsApp বার্তা — কল গ্রহণযোগ্য নয়)</p>
         </div>
 
         <div class="hero-portrait-wrap">
-          <div class="portrait-frame">
-            <img src="assets/doctor.webp" alt="ডাঃ মোঃ ফাহমিদুল হক (রিয়ন)" width="768" height="1024" fetchpriority="high" decoding="async">
+          <div class="crest-stage">
+            <svg class="crest-orbit-svg" viewBox="0 0 380 380" fill="none" aria-hidden="true">
+              <!-- ঘূর্ণায়মান সূক্ষ্ম সার্জিক্যাল ড্যাশড রিং -->
+              <circle class="orbit-spin" cx="190" cy="190" r="182" stroke="#0D6E6E" stroke-width="1.8" stroke-dasharray="10 7"/>
+              <!-- অঙ্কন হওয়া গাঢ় নেভি-গোল্ড রিং -->
+              <circle class="orbit-draw" cx="190" cy="190" r="168" stroke="#C68B24" stroke-width="2.6" stroke-linecap="round"/>
+              <!-- ৪ কোণে সূক্ষ্ম মেডিকেল ডায়মন্ড -->
+              <g class="orbit-spin-slow">
+                <polygon points="190,2 195,8 190,14 185,8" fill="#0D6E6E"/>
+                <polygon points="190,366 195,372 190,378 185,372" fill="#0D6E6E"/>
+                <polygon points="2,190 8,185 14,190 8,195" fill="#C68B24"/>
+                <polygon points="366,190 372,185 378,190 372,195" fill="#C68B24"/>
+              </g>
+            </svg>
+            <div class="crest-photo-core">
+              <img src="assets/doctor.webp" alt="ডাঃ মোঃ ফাহমিদুল হক (রিয়ন)" width="768" height="1024" fetchpriority="high" decoding="async">
+            </div>
+            <div class="crest-caption-plate" aria-hidden="true">BMDC REG: A-63275</div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ২. সাপ্তাহিক সময়সূচি ও কুমিল্লা/ফেনী চেম্বার -->
-    <section id="schedule" class="section chambers-section">
+    <section id="schedule" class="section chambers-section" data-reveal>
       <div class="container">
         <h2 class="section-heading" data-i18n="scheduleTitle">সাপ্তাহিক রোগী দেখার সময়সূচি ও চেম্বার</h2>
         <p class="section-sub" data-i18n="scheduleSub">শনি থেকে বৃহঃ ৩–৮টা এবং শুক্রবার ৩–৫টা পর্যন্ত কুমিল্লায়; প্রতি রবিবার ৩:৩০–৭টা ফেনীতে রোগী দেখেন।</p>
 
         <div id="week-strip" class="week-strip" aria-label="সাপ্তাহিক সময়সূচি"></div>
 
-        <div id="chambers" class="chambers-grid">
+        <div id="chambers" class="chambers-grid" data-reveal>
           <article class="chamber-block chamber-cumilla">
             <div>
               <span class="chamber-city" data-i18n="cumillaTag">কুমিল্লা চেম্বার</span>
@@ -174,7 +192,7 @@
     </section>
 
     <!-- ৩. চিকিৎসাসেবা (অপ্রতিসম তালিকা ও গোপনীয়তার আশ্বাস) -->
-    <section id="care" class="section care-section">
+    <section id="care" class="section care-section" data-reveal>
       <div class="container care-layout">
         <div class="care-intro-sticky">
           <h2 class="section-heading" data-i18n="careTitle">কোন সমস্যায় পরামর্শ নেবেন</h2>
@@ -187,7 +205,7 @@
     </section>
 
     <!-- ৪. সিরিয়াল (ফোনে) ও অনলাইন পরামর্শ (শুধু WhatsApp) -->
-    <section id="booking" class="section booking-section">
+    <section id="booking" class="section booking-section" data-reveal>
       <div class="container booking-layout">
         <div>
           <h2 class="section-heading" data-i18n="bookingTitle">চেম্বার সিরিয়াল ও অনলাইন পরামর্শ</h2>
