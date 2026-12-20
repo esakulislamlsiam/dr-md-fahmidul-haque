@@ -75,7 +75,7 @@
       stickyWa: 'অনলাইন (WhatsApp)',
       footerRole: 'এমবিবিএস, বিসিএস (স্বাস্থ্য), এম.এস (ইউরোলজি) • বিএমডিসি রেজি: A-63275',
       footerNotice: 'এই ওয়েবসাইটের তথ্য রোগীর সচেতনতার জন্য, জরুরি অবস্থায় নিকটস্থ হাসপাতালে যোগাযোগ করুন।',
-      footerCredit: 'ওয়েবসাইট: Zayvik'
+      footerCreditLabel: 'ডিজাইন ও ডেভলপড বাই'
     },
     en: {
       demoLabel: 'Demo Website',
@@ -147,7 +147,7 @@
       stickyWa: 'Online (WhatsApp)',
       footerRole: 'MBBS, BCS (Health), MS (Urology) • BMDC Reg: A-63275',
       footerNotice: 'Information on this website supports patient awareness; in emergencies visit the nearest hospital.',
-      footerCredit: 'Website: Zayvik'
+      footerCreditLabel: 'Design & Developed by'
     }
   };
 

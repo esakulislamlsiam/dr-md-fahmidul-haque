@@ -1,6 +1,6 @@
 window.DOCTOR_CONFIG = {
-  siteUrl: "https://esakulislamlsiam.github.io/dr-md-fahmidul-haque",
-  demo: true,
+  siteUrl: "https://drfahmidulhaque.com",
+  demo: false,
   whatsappIntl: "8801957110885",
   whatsappDisplayBn: "০১৯৫৭-১১০৮৮৫",
   whatsappDisplayEn: "01957-110885",
