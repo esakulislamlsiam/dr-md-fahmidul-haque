@@ -1071,6 +1071,75 @@ h1, h2, h3, h4 {
 }
 
 /* ==========================================================================
+   4b. FAQ Section
+   ========================================================================== */
+.faq-section {
+  background-color: var(--parchment);
+  border-top: 1px solid var(--rule);
+}
+
+.faq-list {
+  display: grid;
+  gap: 12px;
+  max-width: 860px;
+}
+
+.faq-item {
+  background-color: var(--white);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  min-height: 54px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.06rem;
+  color: var(--navy);
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: '+';
+  flex-shrink: 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--teal);
+}
+
+.faq-item[open] summary {
+  border-bottom: 1px solid var(--rule);
+}
+
+.faq-item[open] summary::after {
+  content: '−';
+}
+
+.faq-item summary:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: -2px;
+}
+
+.faq-item p {
+  margin: 0;
+  padding: 14px 20px 18px;
+  color: var(--ink);
+  font-size: 1rem;
+  line-height: 1.72;
+}
+
+/* ==========================================================================
    5. Footer & Mobile Sticky Bar
    ========================================================================== */
 .site-footer {
@@ -1113,6 +1182,22 @@ h1, h2, h3, h4 {
 .footer-phones a {
   color: #F4C46B;
   font-weight: 700;
+}
+
+.footer-review {
+  margin: 0 0 12px;
+  font-size: 0.96rem;
+}
+
+.footer-review a {
+  color: #F4C46B;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-review a:hover {
+  color: #ffffff;
 }
 
 .footer-disclaimer {
